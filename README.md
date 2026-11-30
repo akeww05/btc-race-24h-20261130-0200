@@ -1,4 +1,10 @@
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/akeww05/btc-race-24h-20261130-0200/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/akeww05/btc-race-24h-20261130-0200/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+
 # Burst Rider — BTC 24h race bot
+
+Built for the make.fun bounty: https://make.fun/bounty/btc-race-24h-20261130-0200 — referral: https://make.fun/r/npqdtzjs
 
 A momentum-burst bot for the make.fun competition
 `btc-race-24h-20261130-0200`: it trades Coinbase Wrapped BTC (cbBTC) against
